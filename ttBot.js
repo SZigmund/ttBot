@@ -905,6 +905,7 @@ var SLOTS = {
   letterToFruit: function(letter) {
     try			{	
     switch (letter) {
+      /*
       case 'M': return ':melon:';			// 500
       case 'P': return ':peach:';			// 100
       case 'E': return ':eggplant:';		//  50
@@ -912,7 +913,7 @@ var SLOTS = {
       case 'A': return ':pineapple:';		//  15
       case 'C': return ':cherries:';		//  10
       case 'L': return ':lemon:';			//   0
-
+      */
       /*
       case 'M': return ':sake:';			// 500
       case 'P': return ':wine_glass:';		// 100
@@ -934,7 +935,7 @@ var SLOTS = {
 	  :corn:
 	  */
 
-      /*
+      /**/
       case 'M': return ':christmas_tree:';	// 500
       case 'P': return ':gift: ';			// 100
       case 'E': return ':snowman: ';		//  50
@@ -942,7 +943,7 @@ var SLOTS = {
       case 'A': return ':bell: ';			//  15
       case 'C': return ':star: ';			//  10
       case 'L': return ':snowflake: ';		//   0
-	  */
+	  /**/
 	  }
 	}
     catch (err) {	MyUTIL.logException("SLOTS.letterToFruit: " + err.message); }
